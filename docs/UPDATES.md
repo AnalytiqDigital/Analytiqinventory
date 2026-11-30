@@ -7,9 +7,9 @@
 | Setting          | Value                                                                  |
 | ---------------- | ---------------------------------------------------------------------- |
 | `appId`          | `com.analytiq.inventory`                                               |
-| `productName`    | `AnalytIQ Inventory & POS`                                             |
+| `productName`    | `StockPilot`                                             |
 | `build.win.icon` | `build/icon.png` (electron-builder converts it to `.ico`)              |
-| `artifactName`   | `AnalytIQ-Inventory-Setup-${version}.${ext}`                           |
+| `artifactName`   | `StockPilot-Setup-${version}.${ext}`                           |
 | `nsis`           | per-user install, changeable directory, desktop + Start Menu shortcuts |
 | `copyright`      | Copyright © 2026 AnalytIQ Digital                                      |
 
@@ -33,7 +33,7 @@ customer releases must be signed. Buy a Windows code-signing certificate
 
 ```bash
 cd apps/desktop
-export CSC_LINK="/secure/path/AnalytIQ-CodeSigning.pfx"
+export CSC_LINK="/secure/path/StockPilot-CodeSigning.pfx"
 export CSC_KEY_PASSWORD="..."          # password of the .pfx
 pnpm dist:signed
 ```
@@ -81,7 +81,7 @@ installs anything by itself:
 
 1. Host a folder over HTTPS containing:
    - `latest.json`
-   - the current installer (`AnalytIQ-Inventory-Setup-<version>.exe`)
+   - the current installer (`StockPilot-Setup-<version>.exe`)
 2. Point installations at it with the `ANALYTIQ_UPDATE_URL` environment
    variable (for example `https://updates.your-domain.example/inventory`).
 
@@ -90,7 +90,7 @@ installs anything by itself:
 ```json
 {
   "version": "1.2.0",
-  "url": "https://updates.your-domain.example/inventory/AnalytIQ-Inventory-Setup-1.2.0.exe",
+  "url": "https://updates.your-domain.example/inventory/StockPilot-Setup-1.2.0.exe",
   "notes": "Faster reports, table transfer fixes."
 }
 ```

@@ -6,7 +6,7 @@ have it reviewed before publishing.**
 Last updated: [DATE]
 
 This notice explains how **[BUSINESS NAME]** ("we") handles personal data in
-connection with AnalytIQ Inventory & POS, the checkout website and licence
+connection with StockPilot, the checkout website and licence
 issuance, under the Nigeria Data Protection Act 2023 (NDPA). The NDPC is the
 supervisory authority.
 

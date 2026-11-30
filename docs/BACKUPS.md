@@ -1,6 +1,6 @@
 # Backups and restore
 
-Every AnalytIQ installation takes verified, local database snapshots and can
+Every StockPilot installation takes verified, local database snapshots and can
 roll back to any of them from **Settings → Backups**. Nothing leaves the
 machine and no cloud account is required.
 
@@ -36,7 +36,7 @@ an arbitrary file.
 
 | Mode              | Folder                                                             |
 | ----------------- | ------------------------------------------------------------------ |
-| Desktop (primary) | `%APPDATA%/AnalytIQ Inventory & POS/backups`                       |
+| Desktop (primary) | `%APPDATA%/StockPilot/backups`                       |
 | LAN server        | the `backups` folder beside the database file (`ANALYTIQ_DB_PATH`) |
 
 LAN clients list and trigger backups through the primary computer; the

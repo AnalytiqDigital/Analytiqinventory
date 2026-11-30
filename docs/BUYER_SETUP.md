@@ -1,12 +1,12 @@
 # Buyer setup sheet
 
-A one-page guide for a new customer installing AnalytIQ Inventory on Windows
+A one-page guide for a new customer installing StockPilot on Windows
 without a code-signing certificate. Give it to the buyer together with the
 installer and their licence key email.
 
 ## 1. Install
 
-1. Copy `AnalytIQ-Inventory-Setup-1.0.0.exe` to the shop computer (USB or
+1. Copy `StockPilot-Setup-1.0.0.exe` to the shop computer (USB or
    download link) and double-click it.
 2. Windows SmartScreen may say **"Windows protected your PC"** because the
    installer is not code-signed. Click **More info**, then **Run anyway**.
@@ -22,7 +22,7 @@ exact file name or deliver it on USB, which usually bypasses SmartScreen.
 
 ## 2. First run
 
-1. Open **AnalytIQ Inventory** from the desktop. Click **Set up my business**.
+1. Open **StockPilot** from the desktop. Click **Set up my business**.
 2. Enter the business name, phone/address/TIN as needed, choose the business
    type (retail, restaurant, pharmacy, etc.), currency and VAT rate, then
    create the administrator (owner) account. Use at least 8 characters.
@@ -45,7 +45,7 @@ exact file name or deliver it on USB, which usually bypasses SmartScreen.
 
 - **Settings → Backups** creates and restores verified snapshots. Keep a copy
   on a USB drive or another computer each day.
-- Do not delete the `AnalytIQ` folder in `%APPDATA%` — it holds the database.
+- Do not delete the `StockPilot` folder in `%APPDATA%` — it holds the database.
 
 ## 5. Support
 

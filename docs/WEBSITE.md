@@ -105,7 +105,7 @@ browser; browsing the landing page and docs works without it.
       with the location details prefilled.
 - [ ] WhatsApp buttons open `https://wa.me/2348139711767` with a prefilled message.
 - [ ] `/docs/installation` and `/docs/usage` render; the download button points
-      at the public AnalytIQ downloads release (or `NEXT_PUBLIC_DOWNLOAD_URL`).
+      at the public StockPilot downloads release (or `NEXT_PUBLIC_DOWNLOAD_URL`).
 - [ ] `/legal/terms`, `/legal/privacy` and `/legal/refund` render and are linked
       from the footer.
 - [ ] The SHA-256 on `/download` matches the hosted ZIP

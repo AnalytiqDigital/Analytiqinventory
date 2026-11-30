@@ -6,7 +6,7 @@ it reviewed by a Nigerian lawyer before publishing.**
 Last updated: [DATE]
 
 This agreement is between **[BUSINESS NAME]**, [address], [state], Nigeria
-("we", "us") and the person or business that installs AnalytIQ Inventory & POS
+("we", "us") and the person or business that installs StockPilot
 ("you"). Installing or activating the software means you accept these terms.
 
 ## 1. Licence granted

@@ -1,6 +1,6 @@
 # Offline license keys
 
-AnalytIQ is sold with **offline, signed license keys**. A key is created once by
+StockPilot is sold with **offline, signed license keys**. A key is created once by
 the vendor and pasted into the app on the customer's computer. Nothing is sent
 over the network: the app only needs the vendor's **public** key to check the
 signature.
@@ -50,7 +50,7 @@ the first successful activation records `licence id → installation id` in the
 
 To move computers, **Settings → Licence → Deactivate this computer** releases
 the binding and removes the local key. If the old machine is gone, support
-clears the **Install id** cell in the **AnalytIQ activations** sheet after
+clears the **Install id** cell in the **StockPilot activations** sheet after
 confirming the customer on WhatsApp or phone. Keys issued with `--device` (the
 vendor CLI) are bound in the payload itself and activate offline; the registry
 is not consulted for them.

@@ -189,7 +189,7 @@ Verified locally: `pnpm --filter @analytiq/local-server typecheck` and build,
 
 Packaging: the Electron main/preload are esbuild-bundled (pnpm's strict layout
 made electron-builder drop transitive deps), `better-sqlite3` is unpacked from
-the asar, and `apps/desktop/release/AnalytIQ-Inventory-Setup-0.1.0.exe` was
+the asar, and `apps/desktop/release/StockPilot-Setup-0.1.0.exe` was
 built and smoke-tested — packaged SQLite loads, all 7 migrations apply, and the
 installed app starts and creates its database.
 
@@ -324,7 +324,7 @@ Implemented:
   `README.md` and `CHANGELOG.md`.
 
 Version bumped to `1.1.0`; installer is now
-`apps/desktop/release/AnalytIQ-Inventory-Setup-1.1.0.exe` (unsigned until the
+`apps/desktop/release/StockPilot-Setup-1.1.0.exe` (unsigned until the
 certificate is bought).
 
 Verification: database 92/92 (8 new), local-server 20/20 (1 new), desktop
@@ -381,7 +381,7 @@ Implemented:
 Verification: database 102/102, local-server 23/23, desktop 44/44, validation
 20/20, licensing 7/7, business-logic 2/2, cloud-api 25/25, `pnpm -r lint`
 clean, `pnpm -r typecheck` clean, renderer + Electron bundle build clean.
-Installer re-packed (`release/AnalytIQ-Inventory-Setup-1.1.0.exe`) after
+Installer re-packed (`release/StockPilot-Setup-1.1.0.exe`) after
 pre-seeding the `winCodeSign` cache without the darwin symlinks, which avoids
 the 7-Zip symlink-privilege failure on a non-admin shell.
 
@@ -554,7 +554,7 @@ Verification: validation 21/21, database 119/119, desktop 89/89, local-server
 Done:
 
 - Version bumped to `1.0.0` (root and desktop); installer built:
-  `apps/desktop/release/AnalytIQ-Inventory-Setup-1.0.0.exe` (unsigned until the
+  `apps/desktop/release/StockPilot-Setup-1.0.0.exe` (unsigned until the
   certificate is bought; the public key is embedded in the package).
 - Production Ed25519 keypair generated: public key embedded in the app, private
   key at `.secrets/license-private.pem` (git-ignored, backup offline). Key
