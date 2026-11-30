@@ -37,11 +37,11 @@ export function locationFromHeaders(headers: Headers): VisitLocation {
 export function licenceEmail(order: OrderView, website: string): MailMessage {
   return {
     to: order.email,
-    subject: 'Your AnalytIQ licence key',
+    subject: 'Your StockPilot licence key',
     text: [
       `Hi ${order.name || order.business},`,
       '',
-      'Thank you for buying AnalytIQ Inventory & POS.',
+      'Thank you for buying StockPilot.',
       '',
       `Order reference: ${order.reference}`,
       `Licence key (paste it into Settings → Licence):`,

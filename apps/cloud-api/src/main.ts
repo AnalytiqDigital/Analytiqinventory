@@ -18,7 +18,7 @@ async function bootstrap(): Promise<void> {
     maxAge: 86_400,
   });
   const document = new DocumentBuilder()
-    .setTitle('AnalytIQ Cloud API')
+    .setTitle('StockPilot Cloud API')
     .setDescription('Plans, Paystack checkout and license issuance')
     .setVersion('0.1.0')
     .build();

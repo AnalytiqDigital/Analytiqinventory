@@ -46,15 +46,15 @@ describe('downloadUrl', () => {
     delete process.env.NEXT_PUBLIC_DOWNLOAD_URL;
     expect(downloadUrl()).toBe(DEFAULT_INSTALLER_URL);
     expect(DEFAULT_INSTALLER_URL).toContain(
-      `analytiq-downloads/releases/download/v${INSTALLER_VERSION}/`
+      `stockpilot-downloads/releases/download/v${INSTALLER_VERSION}/`
     );
     expect(isInstallerHosted()).toBe(true);
   });
 
   it('uses the configured installer URL', () => {
     process.env.NEXT_PUBLIC_DOWNLOAD_URL =
-      'https://downloads.example.com/AnalytIQ-Inventory-Setup-1.1.0.exe';
-    expect(downloadUrl()).toBe('https://downloads.example.com/AnalytIQ-Inventory-Setup-1.1.0.exe');
+      'https://downloads.example.com/StockPilot-Setup-1.1.0.exe';
+    expect(downloadUrl()).toBe('https://downloads.example.com/StockPilot-Setup-1.1.0.exe');
     expect(isInstallerHosted()).toBe(true);
   });
 

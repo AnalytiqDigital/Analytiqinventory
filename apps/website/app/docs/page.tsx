@@ -8,8 +8,8 @@ import {
 } from '../../lib/site';
 
 export const metadata: Metadata = {
-  title: 'Docs — AnalytIQ Inventory & POS',
-  description: 'Installation and daily-use guides for AnalytIQ Inventory & POS.',
+  title: 'Docs — StockPilot',
+  description: 'Installation and daily-use guides for StockPilot.',
 };
 
 export default function DocsPage() {
@@ -18,7 +18,7 @@ export default function DocsPage() {
       <div className="container">
         <div className="docs-head">
           <span className="eyebrow">Help &amp; docs</span>
-          <h1>Everything you need to run AnalytIQ</h1>
+          <h1>Everything you need to run StockPilot</h1>
           <p>
             Install the app on a Windows PC, set up your shop, and learn the daily screens. These
             guides are written for shop owners and staff, not technicians.
@@ -46,7 +46,7 @@ export default function DocsPage() {
                   your reports.
                 </p>
                 <a className="text-link" href="/docs/usage">
-                  How to use AnalytIQ →
+                  How to use StockPilot →
                 </a>
               </article>
             </div>
@@ -54,7 +54,7 @@ export default function DocsPage() {
             <h2>Quick answers</h2>
             <h3>Do I need internet in the shop?</h3>
             <p>
-              No. AnalytIQ runs on the shop computer and keeps selling offline. Internet is only
+              No. StockPilot runs on the shop computer and keeps selling offline. Internet is only
               needed to buy a licence, receive app updates, send WhatsApp alerts or sync branches.
             </p>
             <h3>Where is my data stored?</h3>
@@ -72,7 +72,7 @@ export default function DocsPage() {
 
             <div className="callout green">
               <strong>Need a hand?</strong> Message us on WhatsApp at{' '}
-              <a href={whatsappUrl('Hi AnalytIQ, I need help.')} target="_blank" rel="noreferrer">
+              <a href={whatsappUrl('Hi StockPilot, I need help.')} target="_blank" rel="noreferrer">
                 {SUPPORT_WHATSAPP_LABEL}
               </a>{' '}
               or <a href={callUrl()}>call {SUPPORT_PHONE_LABEL}</a>. We can walk you through
@@ -84,7 +84,7 @@ export default function DocsPage() {
                 Read the installation guide
               </a>
               <a className="btn btn-outline" href="/download">
-                Download AnalytIQ
+                Download StockPilot
               </a>
             </div>
           </div>

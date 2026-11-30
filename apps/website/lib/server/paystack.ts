@@ -81,7 +81,7 @@ export class PaystackClient {
   private assertConfigured(): void {
     if (!this.configured) {
       throw new PaymentError(
-        'Online card payment is not configured yet. Contact AnalytIQ to complete the purchase.',
+        'Online card payment is not configured yet. Contact StockPilot to complete the purchase.',
         503,
         'PAYSTACK_NOT_CONFIGURED'
       );

@@ -6,10 +6,10 @@ export const SUPPORT_HOURS = 'Monday–Saturday, 9:00–18:00 WAT';
 export const COMPANY_SITE = 'https://www.analytiq.ng';
 export const COMPANY_SITE_LABEL = 'www.analytiq.ng';
 export const DOWNLOAD_FALLBACK_PATH = '/download';
-export const INSTALLER_VERSION = '1.3.1';
-export const DEFAULT_INSTALLER_URL = `https://github.com/AnalytiqDigital/analytiq-downloads/releases/download/v${INSTALLER_VERSION}/AnalytIQ-Inventory-${INSTALLER_VERSION}-Windows.zip`;
-export const INSTALLER_SHA256 = '1c45f0b237718d227784d5429da7fb9edb3575be304fbbf3a2562fda0f0d8056';
-export const INSTALLER_SIZE_LABEL = '94 MB';
+export const INSTALLER_VERSION = '2.0.0';
+export const DEFAULT_INSTALLER_URL = `https://github.com/AnalytiqDigital/stockpilot-downloads/releases/download/v${INSTALLER_VERSION}/StockPilot-${INSTALLER_VERSION}-Windows.zip`;
+export const INSTALLER_SHA256 = '02009cc838af88cb9ae367d9fe5cc0fd3d8bf105644ec8a696e9712e58ec6278';
+export const INSTALLER_SIZE_LABEL = '95 MB';
 
 /** Starting anchor for the multi-location cloud version, per location per year. */
 export const CLOUD_LOCATION_ANCHOR_KOBO = 12_000_000;

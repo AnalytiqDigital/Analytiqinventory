@@ -985,7 +985,7 @@ export type ImportKind = keyof typeof importTemplates;
 export const licensePlans = [
   {
     id: 'standard',
-    name: 'AnalytIQ Inventory & POS',
+    name: 'StockPilot',
     tagline: 'One shop location. Everything included.',
     priceKobo: 8_000_000,
     days: 365,

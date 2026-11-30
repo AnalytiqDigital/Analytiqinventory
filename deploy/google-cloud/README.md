@@ -156,7 +156,7 @@ The code is private, so the server needs a read-only key to GitHub.
 
    Copy the line that starts with `ssh-ed25519`.
 
-2. In your browser: GitHub → `AnalytiqDigital/Analytiqinventory` →
+2. In your browser: GitHub → `AnalytiqDigital/stockpilot` →
    **Settings** → **Deploy keys** → **Add deploy key**. Paste the line. Leave
    "Allow write access" **unticked**. Click **Add key**.
 
@@ -165,7 +165,7 @@ The code is private, so the server needs a read-only key to GitHub.
    ```bash
    printf 'Host github.com\n  IdentityFile ~/.ssh/github\n' >> ~/.ssh/config
    chmod 600 ~/.ssh/config
-   git clone git@github.com:AnalytiqDigital/Analytiqinventory.git
+   git clone git@github.com:AnalytiqDigital/stockpilot.git
    ```
 
    Type `yes` if it asks about a fingerprint. You now have a folder called

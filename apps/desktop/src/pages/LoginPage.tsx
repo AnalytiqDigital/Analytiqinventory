@@ -76,7 +76,7 @@ export function LoginPage(): JSX.Element {
  A
  </span>
  <div>
- <p className="text-base font-bold leading-tight tracking-tight">AnalytIQ</p>
+ <p className="text-base font-bold leading-tight tracking-tight">StockPilot</p>
  <p className="text-xs text-white/70">Inventory &amp; POS</p>
  </div>
  </div>
@@ -107,7 +107,7 @@ export function LoginPage(): JSX.Element {
  <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-500 text-base font-black text-white">
  A
  </span>
- <p className="font-bold tracking-tight">AnalytIQ</p>
+ <p className="font-bold tracking-tight">StockPilot</p>
  </div>
  <h1 className="text-2xl font-bold tracking-tight">Welcome back</h1>
  <p className="mt-1 text-sm text-slate-500">Sign in to open your store.</p>

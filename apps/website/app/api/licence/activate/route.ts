@@ -40,7 +40,7 @@ export async function POST(request: Request): Promise<Response> {
     if (binding.state === 'taken') {
       return jsonError(
         409,
-        'This licence key is already activated on another computer. Deactivate it there first, or contact AnalytIQ support.',
+        'This licence key is already activated on another computer. Deactivate it there first, or contact StockPilot support.',
         'LICENSE_IN_USE'
       );
     }

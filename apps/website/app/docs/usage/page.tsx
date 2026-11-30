@@ -3,9 +3,9 @@ import { DocsNav } from '../../../components/DocsNav';
 import { SUPPORT_WHATSAPP_LABEL, whatsappUrl } from '../../../lib/site';
 
 export const metadata: Metadata = {
-  title: 'Daily use guide — AnalytIQ',
+  title: 'Daily use guide — StockPilot',
   description:
-    'How to sell, manage stock, record credit, print receipts and read reports in AnalytIQ Inventory & POS.',
+    'How to sell, manage stock, record credit, print receipts and read reports in StockPilot.',
 };
 
 export default function UsagePage() {
@@ -14,7 +14,7 @@ export default function UsagePage() {
       <div className="container">
         <div className="docs-head">
           <span className="eyebrow">Daily use</span>
-          <h1>Run a normal shop day in AnalytIQ</h1>
+          <h1>Run a normal shop day in StockPilot</h1>
           <p>
             This guide follows the order most shops work in: set up products, sell, receive stock,
             handle credit, then close the day with reports and a backup.
@@ -180,7 +180,7 @@ export default function UsagePage() {
             <div className="callout green">
               <strong>Need training for your staff?</strong> Message{' '}
               <a
-                href={whatsappUrl('Hi AnalytIQ, I would like staff training for the app.')}
+                href={whatsappUrl('Hi StockPilot, I would like staff training for the app.')}
                 target="_blank"
                 rel="noreferrer"
               >

@@ -9,8 +9,8 @@ import {
 } from '../../../lib/site';
 
 export const metadata: Metadata = {
-  title: 'Terms of use — AnalytIQ Inventory & POS',
-  description: 'The licence terms that apply when you install and use AnalytIQ Inventory & POS.',
+  title: 'Terms of use — StockPilot',
+  description: 'The licence terms that apply when you install and use StockPilot.',
 };
 
 export default function TermsPage() {
@@ -20,7 +20,7 @@ export default function TermsPage() {
       <p className="legal-updated">Last updated: 20 November 2026</p>
       <p>
         These terms are between <strong>Analytiq Digital</strong>, Abuja, Nigeria (&ldquo;we&rdquo;,
-        &ldquo;us&rdquo;) and the person or business that installs AnalytIQ Inventory &amp; POS
+        &ldquo;us&rdquo;) and the person or business that installs StockPilot
         (&ldquo;you&rdquo;). Installing or activating the software means you accept them.
       </p>
 
@@ -115,7 +115,7 @@ export default function TermsPage() {
       <h2>10. Contact</h2>
       <p>
         Analytiq Digital, Abuja, Nigeria. WhatsApp:{' '}
-        <a href={whatsappUrl('Hi AnalytIQ, I have a question about the licence terms.')}>
+        <a href={whatsappUrl('Hi StockPilot, I have a question about the licence terms.')}>
           {SUPPORT_WHATSAPP_LABEL}
         </a>{' '}
         · Call: <a href={callUrl()}>{SUPPORT_PHONE_LABEL}</a> ·{' '}

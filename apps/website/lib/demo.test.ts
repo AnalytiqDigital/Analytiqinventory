@@ -3,9 +3,9 @@ import { buildDemoMessage } from './demo';
 
 describe('buildDemoMessage', () => {
   it('sends only the greeting when nothing is filled in', () => {
-    expect(buildDemoMessage({})).toBe('Hi AnalytIQ, I would like a free demo.');
+    expect(buildDemoMessage({})).toBe('Hi StockPilot, I would like a free demo.');
     expect(buildDemoMessage({ name: '   ', phone: '' })).toBe(
-      'Hi AnalytIQ, I would like a free demo.'
+      'Hi StockPilot, I would like a free demo.'
     );
   });
 
@@ -20,7 +20,7 @@ describe('buildDemoMessage', () => {
       email: 'ada@example.com',
     });
     expect(message.split('\n')).toEqual([
-      'Hi AnalytIQ, I would like a free demo.',
+      'Hi StockPilot, I would like a free demo.',
       'Name: Ada',
       'Business: Ada Stores',
       'Business type: Provision store',

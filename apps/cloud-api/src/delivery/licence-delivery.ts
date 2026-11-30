@@ -18,7 +18,7 @@ function emailText(order: Order, website: string): string {
   return [
     `Hi ${order.name || order.business},`,
     '',
-    'Thank you for buying AnalytIQ Inventory & POS.',
+    'Thank you for buying StockPilot.',
     '',
     `Order reference: ${order.reference}`,
     'Licence key (paste it into Settings → Licence):',
@@ -33,7 +33,7 @@ function emailText(order: Order, website: string): string {
 
 function whatsappText(order: Order): string {
   return [
-    `AnalytIQ licence — ${order.business}`,
+    `StockPilot licence — ${order.business}`,
     `Order: ${order.reference}`,
     `Key: ${order.licenseKey ?? ''}`,
     'Open the app → Settings → Licence and paste the key.',
@@ -65,7 +65,7 @@ export class LicenseDelivery {
         body: JSON.stringify({
           from: this.config.emailFrom,
           to: [order.email],
-          subject: 'Your AnalytIQ licence key',
+          subject: 'Your StockPilot licence key',
           text: emailText(order, this.config.websiteUrl),
         }),
       });

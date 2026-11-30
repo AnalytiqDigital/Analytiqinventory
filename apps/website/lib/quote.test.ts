@@ -4,10 +4,10 @@ import { buildQuoteMessage } from './quote';
 describe('buildQuoteMessage', () => {
   it('opens with the cloud-version request when nothing is filled in', () => {
     expect(buildQuoteMessage({})).toBe(
-      'Hi AnalytIQ, I would like a quote for the cloud version (more than one location).'
+      'Hi StockPilot, I would like a quote for the cloud version (more than one location).'
     );
     expect(buildQuoteMessage({ business: '  ', phone: '' })).toBe(
-      'Hi AnalytIQ, I would like a quote for the cloud version (more than one location).'
+      'Hi StockPilot, I would like a quote for the cloud version (more than one location).'
     );
   });
 
@@ -23,7 +23,7 @@ describe('buildQuoteMessage', () => {
       notes: 'We use Excel today.',
     });
     expect(message.split('\n')).toEqual([
-      'Hi AnalytIQ, I would like a quote for the cloud version (more than one location).',
+      'Hi StockPilot, I would like a quote for the cloud version (more than one location).',
       'Business: Ada Stores',
       'Contact: Ada Obi',
       'Business type: Supermarket',

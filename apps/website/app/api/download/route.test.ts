@@ -2,13 +2,13 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { GET } from './route';
 
 const APPS_URL = 'https://script.google.com/macros/s/abc/exec';
-const INSTALLER = 'https://installer.example/AnalytIQ.zip';
+const INSTALLER = 'https://installer.example/StockPilot.zip';
 
 function request(): Request {
   const headers = new Headers({
     'x-Vercel-ip-country': 'NG',
     'cf-ipcity': 'Lagos',
-    'user-agent': 'AnalytIQ test',
+    'user-agent': 'StockPilot test',
   });
   return new Request(
     'https://shop.example/api/download?ref=ord_aaaaaaaaaaaaaaaaaaaaaaaa&email=ada%40example.com&source=success',

@@ -18,7 +18,7 @@ export function checkActivationKey(rawKey: string, now = Date.now()): KeyCheck {
     return {
       ok: false,
       status: 400,
-      message: check.reason ?? 'This is not an AnalytIQ licence key',
+      message: check.reason ?? 'This is not an StockPilot licence key',
       code: 'LICENSE_INVALID',
     };
   }

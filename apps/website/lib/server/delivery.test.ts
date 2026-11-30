@@ -23,7 +23,7 @@ function order(overrides: Partial<OrderView> = {}): OrderView {
   return {
     reference: 'ord_abc123',
     planId: 'standard',
-    planName: 'AnalytIQ Inventory & POS',
+    planName: 'StockPilot',
     business: 'Ada Stores',
     name: 'Ada Obi',
     email: 'ada@example.com',
@@ -65,7 +65,7 @@ function fakeFetch(status = 302): { fetch: typeof fetch; sent: Sent[] } {
 
 const MESSAGE: MailMessage = {
   to: 'ada@example.com',
-  subject: 'Your AnalytIQ licence key',
+  subject: 'Your StockPilot licence key',
   text: 'Key: ANQ1.payload.signature',
 };
 
@@ -73,7 +73,7 @@ describe('licenceEmail', () => {
   it('includes the key, order reference and recovery link', () => {
     const mail = licenceEmail(order(), 'https://shop.example');
     expect(mail.to).toBe('ada@example.com');
-    expect(mail.subject).toBe('Your AnalytIQ licence key');
+    expect(mail.subject).toBe('Your StockPilot licence key');
     expect(mail.text).toContain('ANQ1.payload.signature');
     expect(mail.text).toContain('ord_abc123');
     expect(mail.text).toContain('https://shop.example/retrieve-key');
@@ -97,7 +97,7 @@ describe('Apps Script delivery', () => {
         secret: 'shared-secret',
         action: 'email',
         to: 'ada@example.com',
-        subject: 'Your AnalytIQ licence key',
+        subject: 'Your StockPilot licence key',
         text: 'Key: ANQ1.payload.signature',
       },
     });
@@ -141,7 +141,7 @@ describe('email fallbacks', () => {
     expect(sent[0]?.body).toMatchObject({
       from: 'keys@shop.example',
       to: ['ada@example.com'],
-      subject: 'Your AnalytIQ licence key',
+      subject: 'Your StockPilot licence key',
       text: 'Key: ANQ1.payload.signature',
     });
   });

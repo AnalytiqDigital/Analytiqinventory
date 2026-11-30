@@ -15,9 +15,9 @@ import {
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'AnalytIQ Inventory & POS — offline-first software for Windows',
+  title: 'StockPilot — offline-first software for Windows',
   description:
-    'Keep selling when the network is down. AnalytIQ runs on your Windows PC: record sales, track stock and print receipts without internet. 14-day free trial.',
+    'Keep selling when the network is down. StockPilot runs on your Windows PC: record sales, track stock and print receipts without internet. 14-day free trial.',
 };
 
 const organisation = {
@@ -27,7 +27,7 @@ const organisation = {
   url: COMPANY_SITE,
   sameAs: [YOUTUBE_CHANNEL],
   description:
-    'A Nigerian technology and digital transformation company based in Abuja, makers of AnalytIQ Inventory & POS.',
+    'A Nigerian technology and digital transformation company based in Abuja, makers of StockPilot.',
   address: {
     '@type': 'PostalAddress',
     addressLocality: 'Abuja',
@@ -42,7 +42,7 @@ const organisation = {
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
-  const support = whatsappUrl('Hi AnalytIQ, I need help with the inventory app.');
+  const support = whatsappUrl('Hi StockPilot, I need help with the inventory app.');
   return (
     <html lang="en">
       <body>
@@ -59,7 +59,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               <span className="brand-mark" aria-hidden="true">
                 A
               </span>
-              <span className="brand-name">AnalytIQ</span>
+              <span className="brand-name">StockPilot</span>
             </a>
             <nav className="site-nav" aria-label="Main">
               <a className="nav-hide" href="/#features">
@@ -100,9 +100,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                 <span className="brand-mark" aria-hidden="true">
                   A
                 </span>
-                <span className="brand-name">AnalytIQ</span>
+                <span className="brand-name">StockPilot</span>
               </a>
-              <p>AnalytIQ Inventory &amp; POS — offline-first software for Windows shops.</p>
+              <p>StockPilot — offline-first software for Windows shops.</p>
               <p>
                 Made by Analytiq Digital, Abuja, Nigeria. WhatsApp:{' '}
                 <a href={support} target="_blank" rel="noreferrer">
@@ -134,7 +134,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <div className="footer-links">
               <h4>Help</h4>
               <a href="/docs/installation">Installation guide</a>
-              <a href="/docs/usage">How to use AnalytIQ</a>
+              <a href="/docs/usage">How to use StockPilot</a>
               <a href={YOUTUBE_CHANNEL} target="_blank" rel="noreferrer">
                 {YOUTUBE_CHANNEL_LABEL} on YouTube
               </a>

@@ -4,7 +4,7 @@ import { CheckoutError, fetchOrder, retrieveKey, startCheckout, submitLead } fro
 const ORDER = {
   reference: 'ord_abc123',
   planId: 'standard' as const,
-  planName: 'AnalytIQ Inventory & POS',
+  planName: 'StockPilot',
   business: 'Ada Stores',
   name: 'Ada Obi',
   email: 'ada@example.com',

@@ -127,7 +127,7 @@ export function issueFromTransaction(
   const plan = planOf(transaction);
   if (!plan) {
     throw new PaymentError(
-      'This payment has no AnalytIQ plan attached. Contact us on WhatsApp before paying again.',
+      'This payment has no StockPilot plan attached. Contact us on WhatsApp before paying again.',
       500,
       'ORDER_INCOMPLETE'
     );

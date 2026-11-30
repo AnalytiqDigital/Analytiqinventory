@@ -146,7 +146,7 @@ describe('buildProfitAndLoss', () => {
 
   it('exports a CSV with every line and escaped names', () => {
     const csv = buildProfitAndLossCsv(buildProfitAndLoss(makeSummary()));
-    expect(csv).toContain('AnalytIQ profit and loss statement');
+    expect(csv).toContain('StockPilot profit and loss statement');
     expect(csv).toContain('Less: loyalty points redeemed,50.00');
     expect(csv).toContain('Net sales (tax excluded),900.00');
     expect(csv).toContain('Rent,70.00');

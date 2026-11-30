@@ -1,5 +1,5 @@
 # Render blueprint for the cloud API (plans, Paystack checkout, licence issuing).
-# Deploy: Render Dashboard -> Blueprint -> connect AnalytiqDigital/Analytiqinventory.
+# Deploy: Render Dashboard -> Blueprint -> connect AnalytiqDigital/stockpilot.
 # Secrets (PAYSTACK_SECRET_KEY, LICENSE_PRIVATE_KEY) are entered in the dashboard.
 services:
   - type: web

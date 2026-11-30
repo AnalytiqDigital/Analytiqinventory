@@ -76,7 +76,7 @@ function buildCsv(
   to: string
 ): string {
   const lines: Array<Array<string | number>> = [
-    ['AnalytIQ profit statement'],
+    ['StockPilot profit statement'],
     ['From', from],
     ['To', to],
     [],

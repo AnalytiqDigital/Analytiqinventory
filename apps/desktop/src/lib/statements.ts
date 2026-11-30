@@ -158,7 +158,7 @@ function toCsv(lines: Array<Array<string | number>>): string {
 
 export function buildProfitAndLossCsv(statement: ProfitAndLoss): string {
   const lines: Array<Array<string | number>> = [
-    ['AnalytIQ profit and loss statement'],
+    ['StockPilot profit and loss statement'],
     ['From', statement.period.from],
     ['To', statement.period.to],
     [],
@@ -193,7 +193,7 @@ export function buildProfitAndLossCsv(statement: ProfitAndLoss): string {
 
 export function buildProductSalesCsv(statement: ProductSalesStatement): string {
   const lines: Array<Array<string | number>> = [
-    ['AnalytIQ product sales statement'],
+    ['StockPilot product sales statement'],
     ['From', statement.period.from],
     ['To', statement.period.to],
     [],

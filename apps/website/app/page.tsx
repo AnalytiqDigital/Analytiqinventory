@@ -26,7 +26,7 @@ import {
 } from '../lib/site';
 
 export const metadata: Metadata = {
-  title: 'AnalytIQ Inventory & POS — keep selling when the network is down',
+  title: 'StockPilot — keep selling when the network is down',
   description:
     'Offline-first inventory and point-of-sale software for Windows. Record sales, track stock and print receipts without internet. 14-day free trial.',
 };
@@ -122,9 +122,9 @@ const setupSteps = [
 
 const recoverySteps = [
   'Get a replacement Windows PC that meets the minimum specification.',
-  'Install AnalytIQ from this site. The 14-day trial starts automatically.',
+  'Install StockPilot from this site. The 14-day trial starts automatically.',
   'Copy your latest backup from your flash drive or cloud folder.',
-  'Open Settings → Backups, choose the file and restore it. AnalytIQ takes a safety copy first.',
+  'Open Settings → Backups, choose the file and restore it. StockPilot takes a safety copy first.',
   'Message us on WhatsApp to activate your licence on the new machine.',
 ] as const;
 
@@ -142,7 +142,7 @@ const faqs: { question: string; answer: ReactNode }[] = [
   {
     question: 'What if my computer breaks? How do I recover my records?',
     answer:
-      'Your records live in the app data folder on the shop PC, so the backup copy is what saves you. Install AnalytIQ on the replacement PC, restore your latest backup from Settings → Backups, then message us on WhatsApp to activate your licence there.',
+      'Your records live in the app data folder on the shop PC, so the backup copy is what saves you. Install StockPilot on the replacement PC, restore your latest backup from Settings → Backups, then message us on WhatsApp to activate your licence there.',
   },
   {
     question: 'Can I move the licence to a new PC?',
@@ -168,11 +168,11 @@ const faqs: { question: string; answer: ReactNode }[] = [
     question: 'Which printers, scanners and cash drawers work?',
     answer: (
       <>
-        AnalytIQ is documented for Xprinter 58 mm and 80 mm thermal printers and USB keyboard-wedge
+        StockPilot is documented for Xprinter 58 mm and 80 mm thermal printers and USB keyboard-wedge
         barcode scanners. Other Windows printers with their own driver, and Bluetooth scanners that
         act as keyboards, should work. Automatic cash-drawer opening and barcode-label printing are
         not verified yet — test them during the trial or{' '}
-        <a href={whatsappUrl('Hi AnalytIQ, I want to check if my hardware works.')}>ask us first</a>
+        <a href={whatsappUrl('Hi StockPilot, I want to check if my hardware works.')}>ask us first</a>
         .
       </>
     ),
@@ -326,9 +326,9 @@ export default function HomePage() {
   const plan = licensePlans[0];
   const installer = downloadUrl();
   const demo = whatsappUrl(
-    'Hi AnalytIQ, I would like a 20-minute demo of the inventory app on WhatsApp.'
+    'Hi StockPilot, I would like a 20-minute demo of the inventory app on WhatsApp.'
   );
-  const support = whatsappUrl('Hi AnalytIQ, I need help with the inventory app.');
+  const support = whatsappUrl('Hi StockPilot, I need help with the inventory app.');
 
   return (
     <main>
@@ -340,7 +340,7 @@ export default function HomePage() {
               Keep selling <span>when the network is down.</span>
             </h1>
             <p className="lede">
-              AnalytIQ runs on your Windows PC. Record sales, track stock and print receipts without
+              StockPilot runs on your Windows PC. Record sales, track stock and print receipts without
               internet, and keep your records in your own shop.
             </p>
             <div className="hero-actions">
@@ -361,18 +361,18 @@ export default function HomePage() {
             </p>
           </div>
 
-          <figure className="hero-shot" aria-label="The AnalytIQ dashboard">
+          <figure className="hero-shot" aria-label="The StockPilot dashboard">
             <div className="hero-shot-bar" aria-hidden="true">
               <span className="mock-dots">
                 <i />
                 <i />
                 <i />
               </span>
-              <span>AnalytIQ — dashboard</span>
+              <span>StockPilot — dashboard</span>
             </div>
             <Image
               src="/app-dashboard.webp"
-              alt="AnalytIQ dashboard with today's sales, monthly gross and net profit, outstanding credit, low stock alerts, a 7-day sales chart and payment mix"
+              alt="StockPilot dashboard with today's sales, monthly gross and net profit, outstanding credit, low stock alerts, a 7-day sales chart and payment mix"
               width={2000}
               height={1279}
               sizes="(max-width: 1040px) 100vw, 600px"
@@ -493,7 +493,7 @@ export default function HomePage() {
             ))}
           </div>
           <div className="chip-block">
-            <h3>Also included on AnalytIQ</h3>
+            <h3>Also included on StockPilot</h3>
             <ul className="chip-list">
               {alsoIncluded.map((item) => (
                 <li key={item}>{item}</li>
@@ -519,7 +519,7 @@ export default function HomePage() {
               <div className="shot-media">
                 <Image
                   src="/app-dashboard.webp"
-                  alt="AnalytIQ dashboard with today's sales, monthly profit, outstanding credit, low stock alerts, a 7-day sales chart and payment mix"
+                  alt="StockPilot dashboard with today's sales, monthly profit, outstanding credit, low stock alerts, a 7-day sales chart and payment mix"
                   width={2000}
                   height={1279}
                   sizes="(max-width: 1040px) 100vw, 1160px"
@@ -534,7 +534,7 @@ export default function HomePage() {
               <div className="shot-media">
                 <Image
                   src="/app-pos.webp"
-                  alt="AnalytIQ Point of Sale screen with a product grid, category tabs, the current cart, discount and the charge button"
+                  alt="StockPilot Point of Sale screen with a product grid, category tabs, the current cart, discount and the charge button"
                   width={2000}
                   height={1281}
                   sizes="(max-width: 1040px) 100vw, 1160px"
@@ -549,7 +549,7 @@ export default function HomePage() {
               <div className="shot-media">
                 <Image
                   src="/app-login-market.jpg"
-                  alt="AnalytIQ sign-in screen over a photograph of a Lagos market"
+                  alt="StockPilot sign-in screen over a photograph of a Lagos market"
                   width={1600}
                   height={992}
                   sizes="(max-width: 760px) 100vw, (max-width: 1040px) 50vw, 570px"
@@ -563,7 +563,7 @@ export default function HomePage() {
               <div className="shot-media">
                 <Image
                   src="/app-login-supermarket.jpg"
-                  alt="AnalytIQ sign-in screen over a photograph of a supermarket checkout"
+                  alt="StockPilot sign-in screen over a photograph of a supermarket checkout"
                   width={1600}
                   height={999}
                   sizes="(max-width: 760px) 100vw, (max-width: 1040px) 50vw, 570px"
@@ -711,7 +711,7 @@ export default function HomePage() {
             {TUTORIAL_YOUTUBE_ID ? (
               <iframe
                 src={`https://www.youtube-nocookie.com/embed/${TUTORIAL_YOUTUBE_ID}`}
-                title="AnalytIQ Inventory & POS tutorial"
+                title="StockPilot tutorial"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerPolicy="strict-origin-when-cross-origin"
                 allowFullScreen
@@ -752,7 +752,7 @@ export default function HomePage() {
             <span className="eyebrow">Offline-first</span>
             <h2>What works without internet — and what needs it</h2>
             <p>
-              AnalytIQ is offline-first, not offline-only. Selling never waits for a signal; the
+              StockPilot is offline-first, not offline-only. Selling never waits for a signal; the
               internet is only needed for the services below.
             </p>
           </div>
@@ -819,7 +819,7 @@ export default function HomePage() {
             <span className="eyebrow">Your data</span>
             <h2>Your records stay in your shop — and you can take them with you</h2>
             <p>
-              AnalytIQ has no remote access to your business data. Here is exactly how it is kept,
+              StockPilot has no remote access to your business data. Here is exactly how it is kept,
               and what to do if a computer dies.
             </p>
           </div>
@@ -934,7 +934,7 @@ export default function HomePage() {
           <p className="packages-note">
             Other Windows printers with their own driver, and Bluetooth scanners that act as
             keyboards, should work. Test them during the trial, and{' '}
-            <a href={whatsappUrl('Hi AnalytIQ, will my printer or scanner work?')}>ask us</a> if you
+            <a href={whatsappUrl('Hi StockPilot, will my printer or scanner work?')}>ask us</a> if you
             are unsure.
           </p>
         </div>
@@ -971,7 +971,7 @@ export default function HomePage() {
               <li>Multi-branch business (cloud quote)</li>
             </ul>
             <a className="text-link" href="/docs/usage">
-              See how a day looks in AnalytIQ →
+              See how a day looks in StockPilot →
             </a>
           </div>
         </div>
@@ -1145,7 +1145,7 @@ export default function HomePage() {
             <p>
               Analytiq Digital is a Nigerian technology and digital transformation company based in
               Abuja, working with businesses and institutions on the data, software, and automation
-              problems that quietly cost the most time and money. AnalytIQ Inventory &amp; POS is
+              problems that quietly cost the most time and money. StockPilot is
               one of our products —{' '}
               <a href={COMPANY_SITE} target="_blank" rel="noreferrer">
                 {COMPANY_SITE_LABEL}

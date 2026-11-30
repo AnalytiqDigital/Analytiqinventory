@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.0.0 — 30 November 2026
+
+The app is now called **StockPilot**. Same software, new name throughout the
+installer, the Start-menu shortcut, the printed statements and the website.
+
+- **Your data comes with you**: installing 2.0.0 over an older version copies
+  the existing shop database into the new StockPilot folder on first launch.
+  Nothing needs to be exported or re-entered, and the old folder is left in
+  place as a safety copy.
+- **The old shortcut is not removed**: the upgrade replaces the installed app,
+  but the previous "AnalytIQ Inventory & POS" Start-menu shortcut stays behind.
+  Delete it once you have confirmed StockPilot opens your data.
+- **Licence keys keep working**: keys issued under the old name are unchanged
+  and still activate. The key format has not changed.
+
 ## 1.3.1 — 26 November 2026
 
 Expiry dates now work on products that are not kept in batches, and the

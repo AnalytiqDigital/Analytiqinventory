@@ -259,12 +259,12 @@ export default function SuccessStatus() {
               source: 'success',
             })}
           >
-            Download AnalytIQ installer
+            Download StockPilot installer
           </a>
           <a
             className="btn btn-outline"
             href={whatsappUrl(
-              `Hi AnalytIQ, I just bought the ${order.planName} plan for ${order.business}. Please help me install it.`
+              `Hi StockPilot, I just bought the ${order.planName} plan for ${order.business}. Please help me install it.`
             )}
             target="_blank"
             rel="noreferrer"
@@ -276,10 +276,10 @@ export default function SuccessStatus() {
 
       <ol className="steps">
         <li>
-          Download the installer above and install AnalytIQ on the shop computer (Windows will show
+          Download the installer above and install StockPilot on the shop computer (Windows will show
           &ldquo;More info → Run anyway&rdquo;).
         </li>
-        <li>Open AnalytIQ and finish the short setup wizard.</li>
+        <li>Open StockPilot and finish the short setup wizard.</li>
         <li>Go to Settings → Licence.</li>
         <li>
           Paste the key and choose Activate. Keep the computer online for this one step — the key

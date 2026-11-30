@@ -103,7 +103,7 @@ export default function RetrieveKeyForm() {
         <p className="fine-print">
           Activate the key in the app under Settings → Licence, then{' '}
           <a
-            href={whatsappUrl(`Hi AnalytIQ, please help me activate key ${order.reference}.`)}
+            href={whatsappUrl(`Hi StockPilot, please help me activate key ${order.reference}.`)}
             target="_blank"
             rel="noreferrer"
           >

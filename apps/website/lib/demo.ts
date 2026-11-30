@@ -30,7 +30,7 @@ export const BRANCH_COUNTS = [
 
 export function buildDemoMessage(values: Partial<DemoRequestValues>): string {
   const lines = [
-    'Hi AnalytIQ, I would like a free demo.',
+    'Hi StockPilot, I would like a free demo.',
     values.name?.trim() ? `Name: ${values.name.trim()}` : '',
     values.business?.trim() ? `Business: ${values.business.trim()}` : '',
     values.businessType?.trim() ? `Business type: ${values.businessType.trim()}` : '',

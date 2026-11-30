@@ -25,7 +25,7 @@ export const TILLS_PER_LOCATION = [
 
 export function buildQuoteMessage(values: Partial<QuoteRequestValues>): string {
   const lines = [
-    'Hi AnalytIQ, I would like a quote for the cloud version (more than one location).',
+    'Hi StockPilot, I would like a quote for the cloud version (more than one location).',
     values.business?.trim() ? `Business: ${values.business.trim()}` : '',
     values.name?.trim() ? `Contact: ${values.name.trim()}` : '',
     values.businessType?.trim() ? `Business type: ${values.businessType.trim()}` : '',

@@ -197,7 +197,7 @@ export function HelpPage(): JSX.Element {
               size="sm"
               onClick={() =>
                 void ipc.openExternal(
-                  'https://wa.me/2348139711767?text=Hi%20AnalytIQ%2C%20I%20need%20help%20with%20the%20app.'
+                  'https://wa.me/2348139711767?text=Hi%20StockPilot%2C%20I%20need%20help%20with%20the%20app.'
                 )
               }
             >

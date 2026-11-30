@@ -156,7 +156,7 @@ export function PrintLabelsPage(): JSX.Element {
     for (const product of chosen) {
       const count = Number(copies[product.id] ?? defaultCopies);
       for (let i = 0; i < count; i += 1) {
-        labels.push(labelHtml(product, business?.name ?? 'AnalytIQ', business?.currency ?? 'NGN'));
+        labels.push(labelHtml(product, business?.name ?? 'StockPilot', business?.currency ?? 'NGN'));
       }
     }
     const opened = printHtml(labelsDocument(labels.join('')));

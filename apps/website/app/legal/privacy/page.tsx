@@ -9,7 +9,7 @@ import {
 } from '../../../lib/site';
 
 export const metadata: Metadata = {
-  title: 'Privacy notice — AnalytIQ Inventory & POS',
+  title: 'Privacy notice — StockPilot',
   description:
     'How Analytiq Digital handles personal data in the desktop app, the website and licence issuance.',
 };
@@ -21,7 +21,7 @@ export default function PrivacyPage() {
       <p className="legal-updated">Last updated: 20 November 2026</p>
       <p>
         This notice explains how <strong>Analytiq Digital</strong>, Abuja, Nigeria, handles personal
-        data in connection with AnalytIQ Inventory &amp; POS, this website and licence issuance,
+        data in connection with StockPilot, this website and licence issuance,
         under the Nigeria Data Protection Act 2023 (NDPA). The Nigeria Data Protection Commission
         (NDPC) is the supervisory authority.
       </p>
@@ -90,7 +90,7 @@ export default function PrivacyPage() {
       <h2>6. Contact</h2>
       <p>
         Analytiq Digital, Abuja, Nigeria. WhatsApp:{' '}
-        <a href={whatsappUrl('Hi AnalytIQ, I have a privacy question.')}>
+        <a href={whatsappUrl('Hi StockPilot, I have a privacy question.')}>
           {SUPPORT_WHATSAPP_LABEL}
         </a>{' '}
         · Call: <a href={callUrl()}>{SUPPORT_PHONE_LABEL}</a> ·{' '}
