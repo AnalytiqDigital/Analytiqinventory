@@ -29,7 +29,7 @@ Set these in Vercel (Project → Settings → Environment Variables) and in
 | Variable                   | Required | Purpose                                                                                                                                                                         |
 | -------------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `NEXT_PUBLIC_API_URL`      | Yes      | Public origin of the deployed cloud API (`apps/cloud-api`), e.g. `https://api.analytiq.ng`                                                                                      |
-| `NEXT_PUBLIC_DOWNLOAD_URL` | No       | Direct HTTPS link to the Windows installer. Defaults to the public release in `AnalytiqDigital/analytiq-downloads`; set it to `/download` to show the WhatsApp fallback instead |
+| `NEXT_PUBLIC_DOWNLOAD_URL` | No       | Direct HTTPS link to the Windows installer. Defaults to the public release in `AnalytiqDigital/stockpilot-downloads`; set it to `/download` to show the WhatsApp fallback instead |
 | —                          | —        | Support numbers are set in `lib/site.ts`; they are not environment variables                                                                                                    |
 
 `NEXT_PUBLIC_*` values are embedded at build time: redeploy after changing them.
@@ -46,12 +46,12 @@ is uploaded.
 
 The installer is about 95 MB and the repo is already large, so **do not commit
 the `.exe`**. The site points at the public release in
-`github.com/AnalytiqDigital/analytiq-downloads` by default, which works for
+`github.com/AnalytiqDigital/stockpilot-downloads` by default, which works for
 buyers because the source repository is private. Override
 `NEXT_PUBLIC_DOWNLOAD_URL` only to move the download elsewhere:
 
 - **GitHub Releases** (recommended): attach the ZIP to a release on a
-  **separate public downloads repository** (`AnalytiqDigital/analytiq-downloads`)
+  **separate public downloads repository** (`AnalytiqDigital/stockpilot-downloads`)
   and use that asset URL. Releases on a private repository are only
   downloadable by the owner.
 - **Cloudflare R2 / Backblaze B2**: make the object public and use its HTTPS URL.
@@ -60,7 +60,7 @@ buyers because the source repository is private. Override
   rate-limited when the link is shared.
 
 A ready-to-upload bundle is produced at
-`apps/desktop/release/AnalytIQ-Inventory-1.3.1-Windows.zip`. Zip uploads are
+`apps/desktop/release/StockPilot-2.0.0-Windows.zip`. Zip uploads are
 friendlier to browsers and antivirus scans than a bare `.exe`.
 
 Setting `NEXT_PUBLIC_DOWNLOAD_URL=/download` restores the WhatsApp fallback
@@ -68,7 +68,7 @@ shown while the file is not hosted anywhere.
 
 ## Deploy to Vercel
 
-1. The source is on GitHub at `github.com/AnalytiqDigital/Analytiqinventory`
+1. The source is on GitHub at `github.com/AnalytiqDigital/stockpilot`
    (branch `master`, project at the repository root). Push new commits there
    first; Vercel redeploys on every push.
 2. In Vercel, choose **Add New → Project** and import the repository.
@@ -109,7 +109,7 @@ browser; browsing the landing page and docs works without it.
 - [ ] `/legal/terms`, `/legal/privacy` and `/legal/refund` render and are linked
       from the footer.
 - [ ] The SHA-256 on `/download` matches the hosted ZIP
-      (`sha256sum AnalytIQ-Inventory-1.3.1-Windows.zip`).
+      (`sha256sum StockPilot-2.0.0-Windows.zip`).
 - [ ] A Paystack test payment returns to `/checkout/success?reference=…` and shows
       the key, the installer download and the WhatsApp help button.
 - [ ] `/retrieve-key` returns the key for that reference + email and refuses a

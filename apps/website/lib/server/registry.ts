@@ -27,7 +27,7 @@ async function callRegistry(
 ): Promise<RegistryBody> {
   if (!config.appsScriptUrl || !config.appsScriptSecret) {
     throw new PaymentError(
-      'Activation is temporarily unavailable. Message AnalytIQ on WhatsApp.',
+      'Activation is temporarily unavailable. Message StockPilot on WhatsApp.',
       503,
       'ACTIVATION_UNAVAILABLE'
     );

@@ -106,7 +106,7 @@ export function LicensePage(): JSX.Element {
             A
           </span>
           <div>
-            <p className="text-base font-bold leading-tight tracking-tight">AnalytIQ</p>
+            <p className="text-base font-bold leading-tight tracking-tight">StockPilot</p>
             <p className="text-xs text-slate-500">License and activation</p>
           </div>
         </div>

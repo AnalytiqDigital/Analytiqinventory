@@ -84,7 +84,7 @@ describe('checkout controller', () => {
     expect(body.authorizationUrl).toBe('https://checkout.paystack.test/abc');
     expect(body.order).toMatchObject({
       status: 'pending',
-      planName: 'AnalytIQ Inventory & POS',
+      planName: 'StockPilot',
       amountKobo: 8_000_000,
       licenseKey: null,
     });

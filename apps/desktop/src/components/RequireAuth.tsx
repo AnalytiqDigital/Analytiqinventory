@@ -23,7 +23,7 @@ export function RequireAuth(): JSX.Element {
   if (setupComplete === null || !checked) {
     return (
       <div className="flex min-h-screen items-center justify-center">
-        <LoadingState label="Starting AnalytIQ…" />
+        <LoadingState label="Starting StockPilot…" />
       </div>
     );
   }

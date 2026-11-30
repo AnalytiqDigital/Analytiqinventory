@@ -1,4 +1,4 @@
-// AnalytIQ mailer, activation registry and lightweight sales analytics.
+// StockPilot mailer, activation registry and lightweight sales analytics.
 //
 // Deploy as a web app: Execute as "Me", Who has access "Anyone". The site
 // calls it after Paystack confirms a payment (email + orders), when a customer
@@ -54,8 +54,8 @@ function sendKey_(body) {
   var to = String(body.to || '').trim();
   var text = String(body.text || '');
   if (!to || !text) return json_({ ok: false, error: 'missing recipient or text' });
-  GmailApp.sendEmail(to, String(body.subject || 'Your AnalytIQ licence key'), text, {
-    name: 'AnalytIQ',
+  GmailApp.sendEmail(to, String(body.subject || 'Your StockPilot licence key'), text, {
+    name: 'StockPilot',
   });
   return json_({ ok: true });
 }
@@ -81,7 +81,7 @@ function saveLead_(lead) {
     if (OWNER_EMAIL) {
       GmailApp.sendEmail(
         OWNER_EMAIL,
-        'New AnalytIQ lead: ' + (lead.business || lead.name || 'unknown'),
+        'New StockPilot lead: ' + (lead.business || lead.name || 'unknown'),
         JSON.stringify(lead, null, 2)
       );
     }
@@ -96,7 +96,7 @@ function leadSheet_() {
   var id = props.getProperty('LEADS_SHEET_ID');
   if (id) return SpreadsheetApp.openById(id).getSheets()[0];
 
-  var spreadsheet = SpreadsheetApp.create('AnalytIQ leads');
+  var spreadsheet = SpreadsheetApp.create('StockPilot leads');
   props.setProperty('LEADS_SHEET_ID', spreadsheet.getId());
   var sheet = spreadsheet.getSheets()[0];
   sheet.appendRow([
@@ -207,7 +207,7 @@ function analyticsSheet_(name, header) {
   if (id) {
     spreadsheet = SpreadsheetApp.openById(id);
   } else {
-    spreadsheet = SpreadsheetApp.create('AnalytIQ analytics');
+    spreadsheet = SpreadsheetApp.create('StockPilot analytics');
     props.setProperty('ANALYTICS_SHEET_ID', spreadsheet.getId());
     var existing = spreadsheet.getSheets();
     for (var s = 0; s < existing.length; s += 1) {
@@ -454,7 +454,7 @@ function activationSheet_() {
   var id = props.getProperty('ACTIVATIONS_SHEET_ID');
   if (id) return SpreadsheetApp.openById(id).getSheets()[0];
 
-  var spreadsheet = SpreadsheetApp.create('AnalytIQ activations');
+  var spreadsheet = SpreadsheetApp.create('StockPilot activations');
   props.setProperty('ACTIVATIONS_SHEET_ID', spreadsheet.getId());
   var sheet = spreadsheet.getSheets()[0];
   sheet.setName('activations');

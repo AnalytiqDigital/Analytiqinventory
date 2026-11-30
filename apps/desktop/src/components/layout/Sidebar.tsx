@@ -49,7 +49,7 @@ export function Sidebar(): JSX.Element {
         </div>
         <div className="min-w-0">
           <p className="truncate text-[15px] font-bold tracking-tight text-slate-900 dark:text-white">
-            AnalytIQ
+            StockPilot
           </p>
           <p className="text-[11px] font-semibold text-slate-600 dark:text-slate-400">Inventory &amp; POS</p>
         </div>

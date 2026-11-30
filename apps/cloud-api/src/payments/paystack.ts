@@ -56,7 +56,7 @@ export class PaystackClient {
     if (!this.configured) {
       throw new ApiError(
         503,
-        'Online card payment is not configured yet. Contact AnalytIQ to complete the purchase.',
+        'Online card payment is not configured yet. Contact StockPilot to complete the purchase.',
         'PAYSTACK_NOT_CONFIGURED'
       );
     }

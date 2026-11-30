@@ -3,8 +3,8 @@ import { Suspense } from 'react';
 import SuccessStatus from './status';
 
 export const metadata: Metadata = {
-  title: 'Payment confirmation — AnalytIQ',
-  description: 'Collect your AnalytIQ licence key after payment.',
+  title: 'Payment confirmation — StockPilot',
+  description: 'Collect your StockPilot licence key after payment.',
 };
 
 export default function CheckoutSuccessPage() {

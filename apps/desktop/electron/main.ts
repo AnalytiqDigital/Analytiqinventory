@@ -151,7 +151,7 @@ import {
   writeMeta,
 } from '@analytiq/licensing';
 import path from 'node:path';
-import { copyFileSync, existsSync, mkdirSync, readFileSync } from 'node:fs';
+import { copyFileSync, cpSync, existsSync, mkdirSync, readFileSync } from 'node:fs';
 import log from 'electron-log';
 import { registerLanClient } from './lanClient';
 import { registerPrinterHandlers } from './printer';
@@ -159,7 +159,7 @@ import { registerUpdateHandlers } from './updates';
 
 log.initialize();
 log.transports.file.level = 'info';
-log.info('AnalytIQ Inventory starting');
+log.info('StockPilot starting');
 
 let mainWindow: BrowserWindow | null = null;
 let local: LocalDb | null = null;
@@ -172,6 +172,29 @@ const ALLOWED_LOG_LEVELS = new Set(['info', 'warn', 'error']);
 function dbPath(): string {
   if (process.env.ANALYTIQ_DB_PATH) return process.env.ANALYTIQ_DB_PATH;
   return path.join(app.getPath('userData'), 'local.db');
+}
+
+// Electron names the userData folder after productName, so renaming the app to
+// StockPilot points at an empty folder and orphans every existing shop's data.
+// Copy the old folder across on first run. Copy rather than move: a partial
+// copy must be retryable, and the old install is still on disk.
+function migrateLegacyUserData(): void {
+  const legacyName = 'AnalytIQ Inventory & POS';
+  const current = app.getPath('userData');
+  const legacy = path.join(app.getPath('appData'), legacyName);
+
+  if (path.resolve(legacy) === path.resolve(current)) return;
+  if (!existsSync(legacy)) return;
+  if (existsSync(path.join(current, 'local.db'))) return;
+
+  try {
+    cpSync(legacy, current, { recursive: true, force: true, errorOnExist: false });
+    log.info(`Migrated user data from "${legacyName}" to the StockPilot folder`);
+  } catch (err: unknown) {
+    log.error(
+      `User data migration failed: ${err instanceof Error ? err.message : String(err)}`
+    );
+  }
 }
 
 async function ensureDb(): Promise<LocalDb> {
@@ -2109,6 +2132,7 @@ function resolveLanServerUrl(): string | null {
 }
 
 void app.whenReady().then(async () => {
+  migrateLegacyUserData();
   registerUpdateHandlers();
   // Printing is local hardware: register it in both primary and LAN client
   // mode so every till prints on the printer attached to it.

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import AdminDashboard from './admin-dashboard';
 
 export const metadata: Metadata = {
-  title: 'Sales dashboard — AnalytIQ Inventory & POS',
+  title: 'Sales dashboard — StockPilot',
   robots: { index: false, follow: false },
 };
 

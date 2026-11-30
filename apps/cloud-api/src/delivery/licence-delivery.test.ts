@@ -93,7 +93,7 @@ describe('LicenseDelivery', () => {
     expect(email?.body).toMatchObject({
       from: 'keys@shop.example',
       to: ['ada@example.com'],
-      subject: 'Your AnalytIQ licence key',
+      subject: 'Your StockPilot licence key',
     });
     expect(String(email?.body.text)).toContain('ANQ1.payload.signature');
     expect(String(email?.body.text)).toContain('https://shop.example/retrieve-key');

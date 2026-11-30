@@ -9,8 +9,8 @@ import {
 } from '../../../lib/site';
 
 export const metadata: Metadata = {
-  title: 'Refund policy — AnalytIQ Inventory & POS',
-  description: 'When AnalytIQ Inventory & POS licence purchases can be refunded or replaced.',
+  title: 'Refund policy — StockPilot',
+  description: 'When StockPilot licence purchases can be refunded or replaced.',
 };
 
 export default function RefundPage() {
@@ -72,7 +72,7 @@ export default function RefundPage() {
       <h2>6. Contact</h2>
       <p>
         Analytiq Digital, Abuja, Nigeria. WhatsApp:{' '}
-        <a href={whatsappUrl('Hi AnalytIQ, I would like to request a refund.')}>
+        <a href={whatsappUrl('Hi StockPilot, I would like to request a refund.')}>
           {SUPPORT_WHATSAPP_LABEL}
         </a>{' '}
         · Call: <a href={callUrl()}>{SUPPORT_PHONE_LABEL}</a> ·{' '}

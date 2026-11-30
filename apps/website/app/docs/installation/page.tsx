@@ -10,8 +10,8 @@ import {
 } from '../../../lib/site';
 
 export const metadata: Metadata = {
-  title: 'Installation guide — AnalytIQ',
-  description: 'How to install AnalytIQ Inventory & POS on a Windows PC and activate your licence.',
+  title: 'Installation guide — StockPilot',
+  description: 'How to install StockPilot on a Windows PC and activate your licence.',
 };
 
 export default function InstallationPage() {
@@ -20,7 +20,7 @@ export default function InstallationPage() {
       <div className="container">
         <div className="docs-head">
           <span className="eyebrow">Installation</span>
-          <h1>Install AnalytIQ on your shop computer</h1>
+          <h1>Install StockPilot on your shop computer</h1>
           <p>
             You need one Windows 10 or 11 computer (64-bit) with at least 4 GB RAM and 500 MB free
             disk space. The installer includes everything else — the app works offline from the
@@ -39,8 +39,8 @@ export default function InstallationPage() {
             <h2 id="download">1. Download the installer</h2>
             <p>
               Click the button below to download{' '}
-              <code>AnalytIQ-Inventory-{INSTALLER_VERSION}-Windows.zip</code> (about 95 MB), then
-              extract it. Inside is <code>AnalytIQ-Inventory-Setup-{INSTALLER_VERSION}.exe</code> —
+              <code>StockPilot-{INSTALLER_VERSION}-Windows.zip</code> (about 95 MB), then
+              extract it. Inside is <code>StockPilot-Setup-{INSTALLER_VERSION}.exe</code> —
               the file you run. The download page shows the SHA-256 checksum so you can confirm the
               file is intact.
             </p>
@@ -74,7 +74,7 @@ export default function InstallationPage() {
             </ol>
             <div className="callout amber">
               Only run the installer you downloaded from this site or received directly from
-              AnalytIQ support on WhatsApp ({SUPPORT_WHATSAPP_LABEL}).
+              StockPilot support on WhatsApp ({SUPPORT_WHATSAPP_LABEL}).
             </div>
 
             <h2 id="install">3. Install</h2>
@@ -82,7 +82,7 @@ export default function InstallationPage() {
               <li>Choose the install location (the default is fine) and click Install.</li>
               <li>Wait for the progress bar to finish, then click Finish.</li>
               <li>
-                Open <strong>AnalytIQ Inventory &amp; POS</strong> from the Start menu.
+                Open <strong>StockPilot</strong> from the Start menu.
               </li>
             </ol>
 
@@ -145,7 +145,7 @@ export default function InstallationPage() {
 
             <h2 id="backups">8. Turn on backups</h2>
             <p>
-              AnalytIQ takes an automatic daily backup. Open <strong>Settings → Backups</strong> to
+              StockPilot takes an automatic daily backup. Open <strong>Settings → Backups</strong> to
               see them, create one immediately, or copy the latest file to a flash drive or cloud
               folder. Do this before any major change.
             </p>
@@ -153,7 +153,7 @@ export default function InstallationPage() {
             <div className="callout green">
               <strong>Stuck on a step?</strong>{' '}
               <a
-                href={whatsappUrl('Hi AnalytIQ, I am installing the app and need help.')}
+                href={whatsappUrl('Hi StockPilot, I am installing the app and need help.')}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -164,11 +164,11 @@ export default function InstallationPage() {
 
             <div className="docs-next">
               <a className="btn btn-primary" href="/docs/usage">
-                Next: how to use AnalytIQ
+                Next: how to use StockPilot
               </a>
               <a
                 className="btn btn-outline"
-                href={whatsappUrl('Hi AnalytIQ, I need help installing the app.')}
+                href={whatsappUrl('Hi StockPilot, I need help installing the app.')}
                 target="_blank"
                 rel="noreferrer"
               >

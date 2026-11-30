@@ -627,7 +627,7 @@ export function registerLanClient(serverUrl: string): void {
       log.warn(`LAN request failed (${method} ${pathname}): ${detail}`);
       return {
         ok: false,
-        body: { ok: false, error: `Cannot reach the AnalytIQ server at ${base}`, code: 'NETWORK' },
+        body: { ok: false, error: `Cannot reach the StockPilot server at ${base}`, code: 'NETWORK' },
       };
     }
   }

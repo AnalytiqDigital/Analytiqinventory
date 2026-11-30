@@ -285,7 +285,7 @@ export function SettingsPage(): JSX.Element {
     dailySummaryEnabled?: boolean;
     dailySummaryHour?: number;
   }>({});
-  const [testBody, setTestBody] = useState('Hello from AnalytIQ Inventory');
+  const [testBody, setTestBody] = useState('Hello from StockPilot');
 
   const automationQuery = useQuery({
     queryKey: ['automation'],

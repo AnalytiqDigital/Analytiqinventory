@@ -164,7 +164,7 @@ function naira(kobo: number): string {
 
 function buildCsv(summary: ReportsSummary, from: string, to: string): string {
   const lines: Array<Array<string | number>> = [
-    ['AnalytIQ report'],
+    ['StockPilot report'],
     ['From', from],
     ['To', to],
     [],

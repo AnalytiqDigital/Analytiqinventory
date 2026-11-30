@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import RetrieveKeyForm from './retrieve-key-form';
 
 export const metadata: Metadata = {
-  title: 'Retrieve your licence key — AnalytIQ',
+  title: 'Retrieve your licence key — StockPilot',
   description:
-    'Lost your AnalytIQ licence key? Enter the order reference from your receipt and the email you paid with.',
+    'Lost your StockPilot licence key? Enter the order reference from your receipt and the email you paid with.',
 };
 
 export default function RetrieveKeyPage() {
@@ -20,7 +20,7 @@ export default function RetrieveKeyPage() {
         </div>
         <RetrieveKeyForm />
         <p className="fine-print" style={{ marginTop: 18 }}>
-          Do not have the reference? Search your email for &ldquo;AnalytIQ&rdquo; or reply to your
+          Do not have the reference? Search your email for &ldquo;StockPilot&rdquo; or reply to your
           Paystack receipt and we will resend the key.
         </p>
       </div>

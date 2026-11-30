@@ -58,7 +58,7 @@ describe('licences derived from a paid transaction', () => {
     expect(first.order).toMatchObject({
       reference: REF,
       status: 'paid',
-      planName: 'AnalytIQ Inventory & POS',
+      planName: 'StockPilot',
       amountKobo: 8_000_000,
       paidAt: PAID_AT,
       licenseKey: first.licenseKey,
@@ -90,7 +90,7 @@ describe('licences derived from a paid transaction', () => {
         transaction({ metadata: { order_reference: REF, business: 'Ada Stores' } }),
         privateKeyPem
       )
-    ).toThrowError(/no AnalytIQ plan/);
+    ).toThrowError(/no StockPilot plan/);
     expect(() =>
       issueFromTransaction(
         transaction({ metadata: { order_reference: REF, plan: 'standard' } }),

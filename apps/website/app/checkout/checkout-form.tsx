@@ -251,7 +251,7 @@ export default function CheckoutForm() {
           <span>{formatNaira(payableKobo)}</span>
         </div>
         <p className="fine-print">
-          Payment is handled by Paystack. AnalytIQ never sees your card details. Your licence works
+          Payment is handled by Paystack. StockPilot never sees your card details. Your licence works
           offline once activated, on one computer at a time.
         </p>
       </aside>

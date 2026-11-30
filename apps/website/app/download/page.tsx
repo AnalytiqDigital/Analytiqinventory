@@ -14,15 +14,15 @@ import {
 } from '../../lib/site';
 
 export const metadata: Metadata = {
-  title: 'Download — AnalytIQ Inventory & POS',
-  description: 'Download the AnalytIQ Inventory & POS installer for Windows 10 and 11.',
+  title: 'Download — StockPilot',
+  description: 'Download the StockPilot installer for Windows 10 and 11.',
 };
 
 export default function DownloadPage() {
   const hosted = isInstallerHosted();
   const installer = downloadUrl();
   const requestLink = whatsappUrl(
-    'Hi AnalytIQ, please send me the Windows installer for AnalytIQ Inventory & POS.'
+    'Hi StockPilot, please send me the Windows installer for StockPilot.'
   );
 
   return (
@@ -30,7 +30,7 @@ export default function DownloadPage() {
       <div className="container">
         <div className="download-card">
           <span className="eyebrow">Windows installer</span>
-          <h1>Download AnalytIQ Inventory &amp; POS</h1>
+          <h1>Download StockPilot</h1>
           <p>
             One installer for Windows 10 and 11 (64-bit). The app starts with a 14-day free trial;
             activate a paid licence at any time under Settings → Licence.
@@ -47,11 +47,11 @@ export default function DownloadPage() {
           {hosted ? (
             <>
               <a className="btn btn-primary" href={trackedDownloadUrl({ source: 'public' })}>
-                Download AnalytIQ for Windows
+                Download StockPilot for Windows
               </a>
               <p className="fine-print" style={{ marginTop: 12 }}>
                 The download is a ZIP file. Extract it, then run{' '}
-                <code>AnalytIQ-Inventory-Setup-{INSTALLER_VERSION}.exe</code> inside. On slow or
+                <code>StockPilot-Setup-{INSTALLER_VERSION}.exe</code> inside. On slow or
                 expensive data, message us on WhatsApp and we can send the installer or arrange a
                 flash-drive copy.
               </p>
@@ -74,7 +74,7 @@ export default function DownloadPage() {
             </a>
             <a
               className="btn btn-outline"
-              href={whatsappUrl('Hi AnalytIQ, I need help installing the app.')}
+              href={whatsappUrl('Hi StockPilot, I need help installing the app.')}
               target="_blank"
               rel="noreferrer"
             >
@@ -102,7 +102,7 @@ export default function DownloadPage() {
               download with the value below. In PowerShell:
               <br />
               <code>
-                Get-FileHash .\AnalytIQ-Inventory-{INSTALLER_VERSION}-Windows.zip -Algorithm SHA256
+                Get-FileHash .\StockPilot-{INSTALLER_VERSION}-Windows.zip -Algorithm SHA256
               </code>
               <br />
               Expected: <code className="hash">{INSTALLER_SHA256}</code>

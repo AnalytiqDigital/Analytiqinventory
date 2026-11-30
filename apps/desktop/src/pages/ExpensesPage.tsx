@@ -57,7 +57,7 @@ function downloadFile(filename: string, content: string): void {
 function buildCsv(rows: ExpenseRow[], from: string, to: string): string {
   const totalKobo = rows.reduce((sum, e) => sum + e.amountKobo, 0);
   const lines: Array<Array<string | number>> = [
-    ['AnalytIQ expenses'],
+    ['StockPilot expenses'],
     ['From', from],
     ['To', to],
     [],

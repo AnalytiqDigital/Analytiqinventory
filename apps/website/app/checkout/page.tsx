@@ -3,8 +3,8 @@ import { Suspense } from 'react';
 import CheckoutForm from './checkout-form';
 
 export const metadata: Metadata = {
-  title: 'Buy a licence — AnalytIQ',
-  description: 'Pay securely with Paystack and receive your AnalytIQ licence key instantly.',
+  title: 'Buy a licence — StockPilot',
+  description: 'Pay securely with Paystack and receive your StockPilot licence key instantly.',
 };
 
 export default function CheckoutPage() {
@@ -12,7 +12,7 @@ export default function CheckoutPage() {
     <main className="checkout">
       <div className="container">
         <div className="checkout-head">
-          <h1>Buy your AnalytIQ licence</h1>
+          <h1>Buy your StockPilot licence</h1>
           <p>
             Pay securely with Paystack. The moment payment confirms, your licence key and the
             installer download appear on screen — install the app, then paste the key under Settings
