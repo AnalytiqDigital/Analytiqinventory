@@ -61,7 +61,7 @@ See `apps/cloud-api/.env.example`.
 | `ORDER_STORE_PATH`         | JSON order file (default `./data/orders.json`, git-ignored)                                              |
 | `LEAD_STORE_PATH`          | JSON lead file for demo/quote requests (default `./data/leads.json`)                                     |
 | `RESEND_API_KEY`           | Resend API key for emailing the key after payment; blank skips the email channel                         |
-| `EMAIL_FROM`               | Verified sender, e.g. `AnalytIQ <keys@analytiq.ng>`                                                      |
+| `EMAIL_FROM`               | Verified sender, e.g. `StockPilot <keys@analytiq.ng>`                                                      |
 | `WHATSAPP_TOKEN`           | Meta WhatsApp Cloud API token; blank skips the WhatsApp channel                                          |
 | `WHATSAPP_PHONE_NUMBER_ID` | WhatsApp Cloud API phone-number id                                                                       |
 | `LICENSE_PRIVATE_KEY_PATH` | Ed25519 PEM used to sign keys                                                                            |

@@ -1,4 +1,4 @@
-# AnalytIQ Inventory & POS — Monorepo
+# StockPilot — Monorepo
 
 Inventory and Point of Sale application for Nigerian SMEs. The desktop app runs
 offline on the shop computer, a LAN server shares one database across tills, and
@@ -109,7 +109,7 @@ pnpm build:renderer
 pnpm dist             # electron-builder --win nsis
 ```
 
-Output: `apps/desktop/release/AnalytIQ-Inventory-Setup-<version>.exe`
+Output: `apps/desktop/release/StockPilot-Setup-<version>.exe`
 (`release/` and the `.ebcache/` builder cache are git-ignored).
 
 The main process is bundled with esbuild because electron-builder only copies

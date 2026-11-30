@@ -1,14 +1,14 @@
 # LAN Setup — One Primary, Many Registers
 
 Batch 7 adds a LAN mode for shops with more than one computer. One machine
-(the **primary**) owns the SQLite database and runs the AnalytIQ LAN server.
+(the **primary**) owns the SQLite database and runs the StockPilot LAN server.
 Every other machine runs the same desktop app in **client mode**: it talks to
 the primary over HTTP and Socket.IO and never opens a database file.
 
 ```text
  primary computer                     other computers
 ┌──────────────────────────┐         ┌──────────────────────────┐
-│ AnalytIQ LAN server      │  HTTP   │ AnalytIQ desktop         │
+│ StockPilot LAN server      │  HTTP   │ StockPilot desktop         │
 │  Fastify + Socket.IO     │◄───────►│  client mode (no SQLite) │
 │  SQLite (single writer)  │  :3001  │                          │
 └──────────────────────────┘         └──────────────────────────┘
@@ -29,7 +29,7 @@ Run it with a database path you control:
 
 ```bash
 # Windows (Git Bash shown; use set in cmd.exe)
-ANALYTIQ_DB_PATH="C:/AnalytIQ/data/local.db" \
+ANALYTIQ_DB_PATH="C:/StockPilot/data/local.db" \
   node apps/local-server/dist/index.js
 ```
 
@@ -52,7 +52,7 @@ or run the primary desktop once with `ANALYTIQ_DB_PATH` set to the same file.
 Allow inbound TCP on the chosen port for the **Private** network profile:
 
 ```powershell
-New-NetFirewallRule -DisplayName "AnalytIQ LAN" -Direction Inbound `
+New-NetFirewallRule -DisplayName "StockPilot LAN" -Direction Inbound `
   -Protocol TCP -LocalPort 3001 -Profile Private -Action Allow
 ```
 
@@ -61,7 +61,7 @@ New-NetFirewallRule -DisplayName "AnalytIQ LAN" -Direction Inbound `
 Client mode is chosen at startup, in this order:
 
 1. `ANALYTIQ_SERVER_URL` environment variable.
-2. `server.json` next to `AnalytIQ-Inventory-Setup-*.exe` / the dev executable.
+2. `server.json` next to `StockPilot-Setup-*.exe` / the dev executable.
 3. `server.json` in the desktop app's `userData` folder.
 
 ```json

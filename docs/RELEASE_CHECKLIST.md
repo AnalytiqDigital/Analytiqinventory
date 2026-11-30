@@ -42,7 +42,7 @@ cd apps/desktop
 pnpm dist:signed      # fails unless CSC_LINK is set
 ```
 
-- [ ] `release/AnalytIQ-Inventory-Setup-1.0.0.exe` exists and is signed:
+- [ ] `release/StockPilot-Setup-1.0.0.exe` exists and is signed:
       right-click → Properties → **Digital Signatures** shows the certificate.
 - [ ] Record the installer SHA-256 (`certutil -hashfile <exe> SHA256`) and
       publish it next to the download.
