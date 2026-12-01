@@ -32,8 +32,9 @@ export default function DownloadPage() {
           <span className="eyebrow">Windows installer</span>
           <h1>Download StockPilot</h1>
           <p>
-            One installer for Windows 10 and 11 (64-bit). The app starts with a 14-day free trial;
-            activate a paid licence at any time under Settings → Licence.
+            One installer for Windows 10 and 11 (64-bit). Bought a licence? Your key arrives by
+            email — paste it under Settings → License after setup. Trying the app first? The 14-day
+            trial starts on its own.
           </p>
           <div className="download-meta">
             <span>Windows 10 / 11 · 64-bit</span>
