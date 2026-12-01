@@ -40,13 +40,13 @@ export default function DocsPage() {
                 </a>
               </article>
               <article className="doc-card">
-                <h3>Daily use guide</h3>
+                <h3>User guide</h3>
                 <p>
                   Add products, ring up sales, record stock, take payments, print receipts and read
-                  your reports.
+                  your reports — in plain words.
                 </p>
                 <a className="text-link" href="/docs/usage">
-                  How to use StockPilot →
+                  Read the user guide →
                 </a>
               </article>
             </div>

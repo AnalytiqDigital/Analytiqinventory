@@ -96,6 +96,7 @@ describe('LicenseDelivery', () => {
       subject: 'Your StockPilot licence key',
     });
     expect(String(email?.body.text)).toContain('ANQ1.payload.signature');
+    expect(String(email?.body.text)).toContain('https://shop.example/docs/usage');
     expect(String(email?.body.text)).toContain('https://shop.example/retrieve-key');
 
     const whatsapp = sent.find((call) => call.url.includes('graph.facebook.com'));

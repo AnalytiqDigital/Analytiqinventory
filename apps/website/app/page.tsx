@@ -736,7 +736,7 @@ export default function HomePage() {
             )}
           </div>
           <p className="video-note">
-            Prefer reading? The <a href="/docs/usage">usage guide</a> covers the same steps.
+            Prefer reading? The <a href="/docs/usage">user guide</a> covers the same steps.
             Walkthroughs are published on our{' '}
             <a href={YOUTUBE_CHANNEL} target="_blank" rel="noreferrer">
               {YOUTUBE_CHANNEL_LABEL} YouTube channel
@@ -971,7 +971,7 @@ export default function HomePage() {
               <li>Multi-branch business (cloud quote)</li>
             </ul>
             <a className="text-link" href="/docs/usage">
-              See how a day looks in StockPilot →
+              Read the user guide →
             </a>
           </div>
         </div>

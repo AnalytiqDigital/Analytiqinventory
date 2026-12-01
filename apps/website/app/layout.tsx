@@ -80,6 +80,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               <a className="nav-hide" href="/#cloud-quote">
                 Cloud
               </a>
+              <a className="nav-hide" href="/docs/usage">
+                Guide
+              </a>
               <a className="nav-hide" href="/docs">
                 Docs
               </a>
@@ -134,7 +137,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <div className="footer-links">
               <h4>Help</h4>
               <a href="/docs/installation">Installation guide</a>
-              <a href="/docs/usage">How to use StockPilot</a>
+              <a href="/docs/usage">User guide</a>
               <a href={YOUTUBE_CHANNEL} target="_blank" rel="noreferrer">
                 {YOUTUBE_CHANNEL_LABEL} on YouTube
               </a>

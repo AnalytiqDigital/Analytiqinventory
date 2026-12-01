@@ -77,7 +77,8 @@ describe('licenceEmail', () => {
     expect(mail.text).toContain('ANQ1.payload.signature');
     expect(mail.text).toContain('ord_abc123');
     expect(mail.text).toContain('https://shop.example/retrieve-key');
-    expect(mail.text).toContain('Settings → Licence');
+    expect(mail.text).toContain('https://shop.example/docs/usage');
+    expect(mail.text).toContain('Settings → License');
   });
 });
 

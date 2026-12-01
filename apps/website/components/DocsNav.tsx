@@ -1,7 +1,7 @@
 const items = [
   { href: '/docs', label: 'Overview' },
   { href: '/docs/installation', label: 'Installation' },
-  { href: '/docs/usage', label: 'Daily use' },
+  { href: '/docs/usage', label: 'User guide' },
   { href: '/download', label: 'Download' },
 ];
 
